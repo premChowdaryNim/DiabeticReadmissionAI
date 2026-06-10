@@ -1,0 +1,6 @@
+{
+    "clinical_winner": "LightGBM",
+    "clinical_score": 0.8545093611962433,
+    "research_winner": "Voting Ensemble",
+    "best_auc": 0.6882417254378161
+}
